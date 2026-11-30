@@ -1,1 +1,17 @@
 /* Add CSS Styling */
+#evenid{
+    font-size: 32px;
+    color: #0000ff;
+}
+
+.odd-numbers{
+    background-color: #ffb6c1;
+    font-family: verdana, "DejaVu Sans",  sans-serif;
+}
+.odd-numbers-cool{ font-size: 24px;}
+
+#even{
+    background-color: #90ee90;
+    font-size: 24px;
+    font-weight: bold;
+}
